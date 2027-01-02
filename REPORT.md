@@ -97,6 +97,22 @@ The experiment will compare the adapted student with its unmodified baseline thr
 
 The [implementation plan](docs/implementation-plan.md) defines the experimental workflow, validation procedures and cost analysis.
 
+## 6. Evaluation and Adoption Criteria
+
+The following criteria will guide interpretation of the experimental results.
+
+| Evaluation Outcome | Interpretation |
+|---|---|
+| Positive win-rate difference with a 95% confidence interval excluding zero | Evidence of improved preference under the evaluation conditions |
+| Confidence interval includes zero | Insufficient evidence to establish a preference difference |
+| Negative win-rate difference with a 95% confidence interval excluding zero | Evidence favouring the original student |
+| Positive inference savings and sufficient query volume | Potential recovery of the initial distillation cost |
+| Student inference cost equals or exceeds teacher inference cost | No inference-driven recovery of a positive initial investment |
+
+The primary quality metric will be the difference between distilled and baseline win rates, expressed in percentage points. Ties will remain in the evaluation denominator.
+
+Statistical uncertainty will be assessed using the paired prompt-level outcomes. Practical adoption will also consider the magnitude of improvement, workload requirements and projected serving costs.
+
 ## References
 
 1. Hinton et al. (2015).
