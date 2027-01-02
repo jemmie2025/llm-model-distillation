@@ -38,3 +38,5 @@ The cost worksheet will account for teacher inference, student training and stea
 
 - [Project Requirements](docs/requirements.md)
 - [Implementation Plan](docs/implementation-plan.md)
+- [Technical Research](docs/technical-research.md)
+- [Technical Report](REPORT.md)
